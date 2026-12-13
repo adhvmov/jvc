@@ -1,0 +1,222 @@
+{
+  "nav": {
+    "home": "Home",
+    "tvs": "TVs",
+    "support": "Support",
+    "contact": "Contact",
+    "news": "News",
+    "allTvs": "All TVs",
+    "whereToBuy": "Where to Buy"
+  },
+  "search": {
+    "placeholder": "Search",
+    "noResults": "No results found",
+    "resultsFor": "Search results for:",
+    "clear": "Clear"
+  },
+  "home": {
+    "hero": {
+      "title": "Experience Premium TV Technology",
+      "subtitle": "Discover the Future of Entertainment",
+      "description": "Explore our collection of cutting-edge televisions designed to bring your favorite content to life.",
+      "cta": "Shop Now",
+      "slide1": {
+        "title": "Experience Premium Display Technology",
+        "subtitle": "OLED Excellence",
+        "description": "Discover our range of OLED, QLED, and LED televisions designed for the ultimate viewing experience",
+        "cta": "Browse Products"
+      },
+      "slide2": {
+        "title": "Stunning Visuals, Infinite Contrast",
+        "subtitle": "Perfect Blacks",
+        "description": "OLED technology delivers true-to-life colors and infinite contrast for the most immersive viewing experience",
+        "cta": "Explore OLED"
+      },
+      "slide3": {
+        "title": "Vibrant Colors, Brilliant Brightness",
+        "subtitle": "QLED Innovation",
+        "description": "Quantum Dot technology brings colors to life with exceptional brightness and color accuracy",
+        "cta": "Discover QLED"
+      }
+    },
+    "categories": {
+      "title": "Shop by Category",
+      "explore": "EXPLORE"
+    },
+    "moreCategories": {
+      "title": "More Categories"
+    },
+    "featuredProducts": {
+      "title": "Featured Products",
+      "description": "Discover our most popular and highly-rated television models, carefully selected for exceptional quality and performance",
+      "exploreMore": "Explore More"
+    }
+  },
+  "products": {
+    "title": "All TVs",
+    "product": "product",
+    "products": "products",
+    "noProducts": "No products found",
+    "loading": "Loading products...",
+    "filters": {
+      "title": "Filters",
+      "show": "Show",
+      "hide": "Hide",
+      "category": "Category",
+      "brand": "Brand",
+      "screenSize": "Screen Size",
+      "screenSizeRange": "Screen Size Range",
+      "screenSizeList": "SCREEN SIZE",
+      "displayType": "DISPLAY TYPE",
+      "tvType": "TV TYPE",
+      "priceRange": "Price Range",
+      "tags": "Resolution",
+      "min": "Min",
+      "max": "Max",
+      "range": "Range",
+      "clearAll": "Clear all",
+      "reset": "Reset"
+    },
+    "sort": {
+      "title": "Sort by",
+      "newest": "Newest First",
+      "oldest": "Oldest First",
+      "priceLow": "Price: Low to High",
+      "priceHigh": "Price: High to Low",
+      "nameAsc": "Name: A to Z",
+      "nameDesc": "Name: Z to A"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "page": "Page",
+      "of": "of"
+    }
+  },
+  "product": {
+    "keySpecs": "Key Specifications",
+    "description": "Description",
+    "fullSpecs": "Full Specifications",
+    "relatedProducts": "Related Products",
+    "features": "FEATURES",
+    "specifications": "SPECIFICATIONS",
+    "selectSize": "Select Size",
+    "loading": "Loading product...",
+    "viewSimilar": "View Similar Products"
+  },
+  "specKeys": {
+    "screen_size": "Screen Size",
+    "resolution": "Resolution",
+    "display_type": "Display Type",
+    "refresh_rate": "Refresh Rate",
+    "vrr": "VRR",
+    "input_lag": "Input Lag",
+    "smart_platform": "Smart Platform"
+  },
+  "whereToBuy": {
+    "title": "Where to Buy",
+    "findStore": "Find Store",
+    "seeLocations": "See Locations",
+    "shopOnline": "Shop from our website",
+    "visit": "Visit"
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "We're here to help you find the perfect TV for your home. Reach out to us through any of our channels.",
+    "branches": {
+      "title": "Our Branch Locations",
+      "subtitle": "Visit us at any of our showrooms across the country",
+      "viewMap": "View on Google Maps"
+    },
+    "getInTouch": {
+      "title": "Get in Touch",
+      "email": "Email",
+      "phone": "Phone",
+      "businessHours": "Business Hours",
+      "hours": {
+        "weekdays": "Weekdays: 9AM - 1PM && 4PM - 10PM",
+        "weekends": "Weekends: 4PM - 10PM"
+      }
+    },
+    "purchase": {
+      "title": "Purchase Our Products",
+      "description": "Visit our online store to purchase JVC products",
+      "button": "Shop Now"
+    },
+    "social": {
+      "title": "Follow Us"
+    },
+    "form": {
+      "title": "Send us a Message",
+      "name": "Name",
+      "namePlaceholder": "Your full name",
+      "email": "Email",
+      "emailPlaceholder": "your.email@example.com",
+      "phone": "Phone Number",
+      "phonePlaceholder": "Your phone number",
+      "message": "Message",
+      "messagePlaceholder": "Tell us how we can help you...",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Thank you! Your message has been sent successfully.",
+      "error": "There was an error sending your message. Please try again."
+    }
+  },
+  "footer": {
+    "megaHome": "Mega Home",
+    "description": "Your premier destination for high-quality TVs and home entertainment systems in Bahrain.",
+    "quickLinks": "Quick Links",
+    "contactUs": "Contact Us",
+    "storeHours": "Store Hours",
+    "weekdays": "Weekdays:",
+    "weekends": "Weekends:",
+    "visitShowrooms": "Visit our showrooms in Jidhafs, Nuwaidrat, Banjamra, and Muharraq.",
+    "copyright": "Copyright",
+    "rights": "All rights reserved",
+    "termsOfUse": "Terms of Use",
+    "cookiePolicy": "Cookie Policy",
+    "privacyPolicy": "Privacy Policy",
+    "gdpr": "GDPR"
+  },
+  "support": {
+    "title": "Support",
+    "banner": {
+      "title": "Support"
+    },
+    "search": {
+      "title": "Find Your Product",
+      "placeholder": "Enter product name or model number",
+      "button": "Search"
+    },
+    "videos": {
+      "title": "Videos",
+      "alexaTitle": "How to Setup Alexa on your TV JVC"
+    },
+    "catalogues": {
+      "title": "Catalogues"
+    },
+    "developer": "developed by Akram"
+  },
+  "categories": {
+    "title": "Product Categories",
+    "viewProducts": "View Products",
+    "product": "product",
+    "products": "products"
+  },
+  "chat": {
+    "header": "JVC AI Assistant",
+    "statusOnline": "Online",
+    "statusConnecting": "Connecting...",
+    "welcomeTitle": "Ask JVC AI",
+    "welcomeDesc": "I'm here to help you with anything about our products. Ask me a question about our TVs!",
+    "inputPlaceholder": "Type your message...",
+    "pressEnter": "Press Enter to send",
+    "error": "Sorry, I encountered an error. Please try again.",
+    "suggestions": {
+      "wifi": "How to connect to WiFi?",
+      "channels": "How to setup channels?",
+      "mirroring": "How to use screen mirroring?",
+      "sound": "How to adjust sound settings?"
+    }
+  }
+}

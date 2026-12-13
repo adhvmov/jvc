@@ -1,0 +1,51 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# local env files
+.env*.local
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+
+# added before first push: secrets and files with hard-coded credentials
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+ecosystem.config.js
+start-backend.bat
+start-backend.ps1
+ENV_SETUP.md
+database_schema_admins.sql
+db/schema.sql
+.qodo/
+*.zip
